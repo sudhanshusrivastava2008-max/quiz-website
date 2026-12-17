@@ -25,23 +25,23 @@
 
     <script>
      document.addEventListener("DOMContentLoaded", function(){
-        const loginForm = document.getElementById("#loginForm");
-if(!loginform){
+        const loginForm = document.getElementById("loginForm");
+if(!loginForm){
  alert("Login form not found!");
  return;
 }
         loginForm.addEventListener("submit", function (e)   {
             e.preventDefault();
 
-            const email = document.getElementById("#email").value;
-            const password = document.getElementById("#password").value;
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
 
             if(email!=="" && password!==""){
              alert("Login Successful!");
              window.location.href="quiz.html";
              
             }else{
-             document.getElementById("#error).innerText="Please enter email or password";
+             document.getElementById("error).innerText="Please enter email or password";
             }
         });
      });
