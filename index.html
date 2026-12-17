@@ -13,7 +13,7 @@
         <h1>Quiz App</h1>
 
         <form id="loginForm">
-            <input type="text" id="username" placeholder="Enter Username" required>
+            <input type="email" id="email" placeholder="Enter your email" required>
 
             <input type="password" id="password" placeholder="Enter Password" required>
 
@@ -29,15 +29,15 @@
         loginForm.addEventListener("submit", (e) => {
             e.preventDefault();
 
-            const username = document.querySelector("#username").value;
+            const email = document.querySelector("#email").value;
             const password = document.querySelector("#password").value;
 
-            if (username === "admin" && password === "1234") {
-                window.location.href = "quiz.html";
-            } else {
-                document.querySelector("#error").innerText =
-                    "Invalid username or password!";
-            }
+            if(email!=="" && password!==""){
+             alert("Login Successful!");
+             window.location.href="index.html";
+             
+            }else{
+             document.querySelector("#error).innerText="Please enter email or password";
         });
     </script>
 
